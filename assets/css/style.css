@@ -404,3 +404,7 @@ a.ccard:hover{border-color:var(--cyan);background:rgba(39,198,234,.06)}
 .svc-cta-k{font:600 .74rem var(--fh);letter-spacing:.18em;text-transform:uppercase;opacity:.85}
 .svc-cta-go{display:inline-flex;align-items:center;gap:8px;margin-top:18px;font:600 .95rem var(--fh);align-self:flex-start;padding:10px 18px;border-radius:999px;background:rgba(5,15,23,.25);transition:gap .3s}
 .svc-cta:hover .svc-cta-go{gap:14px}
+.credits{margin-top:18px;font-size:.76rem;color:#6f8796}
+.credits summary{cursor:pointer;list-style:none}.credits summary::-webkit-details-marker{display:none}
+.credits p{margin-top:8px;max-width:900px;line-height:1.6}
+.proj img{object-position:center 40%}
